@@ -4,4 +4,4 @@
 [![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/JollyQL/tiny-rle/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/leaderboard)
 [![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/JollyQL/tiny-rle/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 
-Run-length encoder in Node.js for [make.fun](https://make.fun). Run: `node main.ts`
+Shortest run-length encoder in Node.js for [make.fun](https://make.fun). Run: `node main.ts`
